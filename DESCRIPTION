@@ -1,8 +1,7 @@
 Type: Package
 Package: supernova
 Title: Judd, McClelland, & Ryan Formatting for ANOVA Output
-Version: 3.0.2
-Date: 2026-02-27
+Version: 3.0.3
 Authors@R: c(
     person("Adam", "Blake", , "adam@coursekata.org", role = c("cre", "aut"),
            comment = c(ORCID = "0000-0001-7881-8652")),
@@ -23,17 +22,16 @@ Depends: R (>= 4.1)
 Imports: cli, methods, pillar (>= 1.5.0), purrr, rlang, stringr,
         tibble, vctrs
 Suggests: car, covr, dplyr (>= 1.0.0), ggplot2 (>= 4.0.0), lintr, lme4,
-        magrittr, readr, reformulas, remotes, testthat (>= 2.1.0),
-        tidyr, vdiffr
+        magrittr, readr, reformulas, testthat (>= 2.1.0), tidyr, vdiffr
 Config/testthat/edition: 3
 Encoding: UTF-8
 RoxygenNote: 7.3.2
 NeedsCompilation: no
-Packaged: 2026-02-28 21:55:16 UTC; adamblake
+Packaged: 2026-12-18 23:53:20 UTC; adamblake
 Author: Adam Blake [cre, aut] (ORCID: <https://orcid.org/0000-0001-7881-8652>),
   Jeff Chrabaszcz [aut],
   Ji Son [aut] (ORCID: <https://orcid.org/0000-0002-4258-4791>),
   Jim Stigler [aut] (ORCID: <https://orcid.org/0000-0001-6107-7827>)
 Maintainer: Adam Blake <adam@coursekata.org>
 Repository: CRAN
-Date/Publication: 2026-03-01 06:10:02 UTC
+Date/Publication: 2026-12-19 03:50:02 UTC
